@@ -1,0 +1,9 @@
+{
+  "name": "Financeiro",
+  "short_name": "Financeiro",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#12121b",
+  "theme_color": "#625bf6",
+  "icons": []
+}
