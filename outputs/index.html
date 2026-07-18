@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#625bf6" />
+  <meta name="theme-color" content="#7b283b" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <link rel="manifest" href="manifest.webmanifest" />
   <title>Financeiro</title>
   <style>
-    :root { --bg:#f7f7fb; --panel:#ffffff; --soft:#f0efff; --text:#1e1e2d; --muted:#707087; --line:#e8e7ef; --primary:#625bf6; --primary2:#817bff; --green:#17a772; --red:#e85664; --amber:#e09a25; --shadow:0 10px 30px rgba(37,34,78,.08); }
-    [data-theme="dark"] { --bg:#12121b; --panel:#1e1e2c; --soft:#29283d; --text:#f4f3fb; --muted:#aaa9bd; --line:#3a394c; --primary:#918cff; --primary2:#726af2; --green:#50c995; --red:#ff7b86; --amber:#f7bd55; --shadow:0 12px 32px rgba(0,0,0,.24); }
+    :root { --bg:#fbf7f7; --panel:#ffffff; --soft:#f4e7ea; --text:#2c1c20; --muted:#806a70; --line:#eadde0; --primary:#7b283b; --primary2:#a24b60; --green:#2f7c5b; --red:#b33f4e; --amber:#aa7429; --shadow:0 10px 30px rgba(78,25,39,.09); }
+    [data-theme="dark"] { --bg:#1b1114; --panel:#28191e; --soft:#3b252c; --text:#f9f0f2; --muted:#cbb9be; --line:#51363e; --primary:#d27b90; --primary2:#ae536b; --green:#62c99b; --red:#f0828c; --amber:#efbd61; --shadow:0 12px 32px rgba(0,0,0,.28); }
     *{box-sizing:border-box} body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);transition:.2s background,.2s color} button,input,select{font:inherit} button{cursor:pointer;border:0} .hidden{display:none!important}
-    .login{min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 12% 15%,#d9d7ff 0,transparent 28%),radial-gradient(circle at 88% 88%,#d5f5e8 0,transparent 25%),var(--bg)}
-    .login-card{width:min(440px,100%);background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:36px;box-shadow:var(--shadow)} .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px}.logo{display:grid;place-items:center;width:35px;height:35px;border-radius:12px;background:linear-gradient(135deg,var(--primary),#9b83ff);color:#fff;font-size:20px}.login h1{font-size:28px;margin:34px 0 7px}.sub{color:var(--muted);margin:0 0 26px;line-height:1.5}.field{display:grid;gap:7px;margin:14px 0}.field label{font-size:13px;font-weight:600}.field input,.field select{width:100%;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--text);padding:12px}.btn{background:var(--soft);color:var(--text);border-radius:10px;padding:10px 14px;font-weight:650}.btn.primary{background:var(--primary);color:#fff}.btn.full{width:100%;margin-top:10px;padding:13px}.hint{font-size:12px;color:var(--muted);text-align:center;margin:16px 0 0}.login-error{color:var(--red);font-size:13px;min-height:18px}
-    .app{min-height:100vh;display:flex}.sidebar{width:250px;padding:22px 14px;position:sticky;top:0;height:100vh;border-right:1px solid var(--line);background:var(--panel);display:flex;flex-direction:column;gap:26px}.sidebar .brand{padding:0 10px}.nav{display:grid;gap:3px}.nav button{background:transparent;color:var(--muted);text-align:left;border-radius:10px;padding:11px 12px;font-size:14px;display:flex;align-items:center;gap:11px}.nav button.active,.nav button:hover{background:var(--soft);color:var(--primary);font-weight:650}.nav .ico{width:19px;text-align:center}.userbox{margin-top:auto;border-top:1px solid var(--line);padding:16px 10px 0;display:flex;align-items:center;gap:9px}.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#f4a89c,#b18afb);color:white;display:grid;place-items:center;font-size:13px;font-weight:700}.userbox small{display:block;color:var(--muted);font-size:11px}.logout{margin-left:auto;color:var(--muted);background:transparent;font-size:17px;padding:4px}
+    .login{min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 12% 15%,#eed8de 0,transparent 28%),radial-gradient(circle at 88% 88%,#f4e3ce 0,transparent 25%),var(--bg)}
+    .login-card{width:min(440px,100%);background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:36px;box-shadow:var(--shadow)} .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px}.logo{display:grid;place-items:center;width:35px;height:35px;border-radius:12px;background:linear-gradient(135deg,var(--primary),#a24b60);color:#fff;font-size:20px}.login h1{font-size:28px;margin:34px 0 7px}.sub{color:var(--muted);margin:0 0 26px;line-height:1.5}.field{display:grid;gap:7px;margin:14px 0}.field label{font-size:13px;font-weight:600}.field input,.field select{width:100%;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--text);padding:12px}.btn{background:var(--soft);color:var(--text);border-radius:10px;padding:10px 14px;font-weight:650}.btn.primary{background:var(--primary);color:#fff}.btn.full{width:100%;margin-top:10px;padding:13px}.hint{font-size:12px;color:var(--muted);text-align:center;margin:16px 0 0}.login-error{color:var(--red);font-size:13px;min-height:18px}
+    .app{min-height:100vh;display:flex}.sidebar{width:250px;padding:22px 14px;position:sticky;top:0;height:100vh;border-right:1px solid var(--line);background:var(--panel);display:flex;flex-direction:column;gap:26px}.sidebar .brand{padding:0 10px}.nav{display:grid;gap:3px}.nav button{background:transparent;color:var(--muted);text-align:left;border-radius:10px;padding:11px 12px;font-size:14px;display:flex;align-items:center;gap:11px}.nav button.active,.nav button:hover{background:var(--soft);color:var(--primary);font-weight:650}.nav .ico{width:19px;text-align:center}.userbox{margin-top:auto;border-top:1px solid var(--line);padding:16px 10px 0;display:flex;align-items:center;gap:9px}.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#b45b70,#6f2637);color:white;display:grid;place-items:center;font-size:13px;font-weight:700}.userbox small{display:block;color:var(--muted);font-size:11px}.logout{margin-left:auto;color:var(--muted);background:transparent;font-size:17px;padding:4px}
     main{flex:1;min-width:0;padding:28px clamp(18px,4vw,56px)}.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:28px}.topbar h1{font-size:25px;margin:0;letter-spacing:-.6px}.topbar p{margin:5px 0 0;color:var(--muted);font-size:14px}.top-actions{display:flex;gap:8px;align-items:center}.theme{font-size:18px;width:40px;height:40px;padding:0}.period{color:var(--muted);font-size:14px;padding:10px 12px;border:1px solid var(--line);border-radius:10px}
     .grid{display:grid;grid-template-columns:repeat(4,minmax(150px,1fr));gap:15px}.card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:18px;box-shadow:var(--shadow)}.metric-label{color:var(--muted);font-size:13px}.metric-value{font-size:22px;font-weight:720;margin:8px 0 5px;letter-spacing:-.5px}.up{font-size:12px;color:var(--green)}.down{font-size:12px;color:var(--red)}.content-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:16px;margin-top:16px}.card h2{font-size:16px;margin:0 0 18px}.chart{height:210px;display:flex;align-items:end;gap:16px;padding:10px 3px 0;border-bottom:1px solid var(--line)}.bar-wrap{flex:1;height:100%;display:flex;flex-direction:column;justify-content:end;align-items:center;gap:8px}.bar{width:100%;max-width:40px;border-radius:8px 8px 2px 2px;background:linear-gradient(180deg,var(--primary2),var(--primary))}.bar-wrap span{font-size:11px;color:var(--muted)}.recent{display:grid;gap:2px}.row{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}.row:last-child{border-bottom:0}.row-icon{width:34px;height:34px;border-radius:10px;background:var(--soft);display:grid;place-items:center}.row .detail{flex:1;min-width:0}.row strong{font-size:13px;font-weight:650;display:block}.row small{color:var(--muted);font-size:11px}.amount{font-size:13px;font-weight:650}.negative{color:var(--red)}.positive{color:var(--green)}
-    .page{display:none}.page.active{display:block}.page-head{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px}.page-head h2{font-size:22px;margin:0}.page-head p{color:var(--muted);font-size:14px;margin:5px 0 0}.toolbar{display:flex;gap:10px;align-items:center;margin-bottom:15px}.search{flex:1;max-width:410px;position:relative}.search input{padding-left:36px}.search::before{content:'⌕';position:absolute;left:13px;top:8px;color:var(--muted);font-size:20px}.table-card{padding:4px 18px}.table-head,.income-row{display:grid;grid-template-columns:1.4fr .85fr .8fr .85fr .85fr 92px;align-items:center;gap:10px}.table-head{padding:12px 0;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.04em}.income-row{padding:14px 0;border-top:1px solid var(--line);font-size:13px}.income-row strong{font-size:13px}.badge{display:inline-block;padding:4px 8px;border-radius:99px;background:var(--soft);color:var(--primary);font-size:11px;font-weight:650}.actions{display:flex;gap:5px}.icon-btn{background:transparent;color:var(--muted);padding:6px;border-radius:7px}.icon-btn:hover{background:var(--soft);color:var(--primary)}
+    .page{display:none}.page.active{display:block}.page-head{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px}.page-head h2{font-size:22px;margin:0}.page-head p{color:var(--muted);font-size:14px;margin:5px 0 0}.toolbar{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:15px}.search{flex:1;max-width:460px;position:relative}.search input{width:100%;min-height:44px;padding:11px 14px 11px 42px;border:1px solid var(--line);border-radius:11px;background:var(--panel);color:var(--text);outline:0}.search input::placeholder{color:var(--muted);opacity:1}.search input:focus{border-color:var(--primary);box-shadow:0 0 0 3px var(--soft)}.search::before{content:'⌕';position:absolute;left:14px;top:50%;transform:translateY(-52%);color:var(--primary);font-size:21px;line-height:1;pointer-events:none;z-index:1}.table-card{padding:4px 18px}.table-head,.income-row{display:grid;grid-template-columns:1.4fr .85fr .8fr .85fr .85fr 92px;align-items:center;gap:10px}.table-head{padding:12px 0;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.04em}.income-row{padding:14px 0;border-top:1px solid var(--line);font-size:13px}.income-row strong{font-size:13px}.badge{display:inline-block;padding:4px 8px;border-radius:99px;background:var(--soft);color:var(--primary);font-size:11px;font-weight:650}.actions{display:flex;gap:5px}.icon-btn{background:transparent;color:var(--muted);padding:6px;border-radius:7px}.icon-btn:hover{background:var(--soft);color:var(--primary)}
     .empty-page{padding:52px 16px;text-align:center;color:var(--muted)}.empty-page .empty-icon{font-size:38px;margin-bottom:12px}.empty-page h2{color:var(--text);margin:0 0 8px;font-size:20px}.modal-wrap{position:fixed;inset:0;background:rgba(12,12,23,.48);z-index:10;display:grid;place-items:center;padding:18px}.modal{width:min(570px,100%);max-height:90vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 24px 80px rgba(0,0,0,.25)}.modal-head{display:flex;justify-content:space-between;align-items:center}.modal h2{margin:0;font-size:20px}.close{background:transparent;color:var(--muted);font-size:23px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px 14px;margin:16px 0}.form-grid .field.full-field{grid-column:1/-1}.modal-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:18px}.recurrence-extra{display:none}.recurrence-extra.show{display:grid}.notice{background:var(--soft);color:var(--muted);border-radius:10px;padding:11px;font-size:12px;line-height:1.4;margin-top:5px}.total-row{display:flex;justify-content:space-between;align-items:center;border-top:2px solid var(--line);padding:16px 0 12px;font-weight:700}.total-row strong{font-size:17px}.period-filter{display:flex;gap:8px}.period-filter select{border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--text);padding:10px}
     @media(max-width:850px){.sidebar{width:65px;padding:17px 8px}.sidebar .brand span,.nav button span:not(.ico),.userbox>div{display:none}.sidebar .brand{padding:0;justify-content:center}.nav button{justify-content:center;padding:12px}.userbox{justify-content:center;padding:14px 0 0}.logout{display:none}.grid{grid-template-columns:repeat(2,1fr)}.content-grid{grid-template-columns:1fr}.table-head,.income-row{grid-template-columns:1.3fr .8fr .8fr 80px}.table-head>*:nth-child(3),.income-row>*:nth-child(3),.table-head>*:nth-child(5),.income-row>*:nth-child(5){display:none}}
     @media(max-width:520px){main{padding:20px 14px}.topbar{align-items:flex-start}.topbar h1{font-size:21px}.period{display:none}.grid{gap:10px}.card{padding:14px}.metric-value{font-size:18px}.page-head{align-items:flex-end}.page-head h2{font-size:19px}.toolbar{align-items:stretch;flex-direction:column}.toolbar .search{max-width:none}.form-grid{grid-template-columns:1fr}.table-head,.income-row{grid-template-columns:1fr .7fr 68px;gap:5px}.table-head>*:nth-child(4),.income-row>*:nth-child(4){display:none}.table-head{font-size:9px}.income-row{font-size:12px}.modal{padding:20px}.top-actions .btn:not(.theme){display:none}}
@@ -54,12 +54,12 @@
         <article class="card"><div class="metric-label">Saldo disponível</div><div id="balanceMetric" class="metric-value">R$ 7.430,00</div><div class="up">Saudável para este mês</div></article>
         <article class="card"><div class="metric-label">Economia</div><div class="metric-value">R$ 2.460,00</div><div class="up">Meta mensal: 82%</div></article>
       </div><div class="content-grid"><article class="card"><h2>Fluxo de entradas e saídas</h2><div class="chart"><div class="bar-wrap"><div class="bar" style="height:38%"></div><span>Fev</span></div><div class="bar-wrap"><div class="bar" style="height:56%"></div><span>Mar</span></div><div class="bar-wrap"><div class="bar" style="height:45%"></div><span>Abr</span></div><div class="bar-wrap"><div class="bar" style="height:70%"></div><span>Mai</span></div><div class="bar-wrap"><div class="bar" style="height:60%"></div><span>Jun</span></div><div class="bar-wrap"><div class="bar" style="height:83%"></div><span>Jul</span></div></div></article><article class="card"><h2>Últimos lançamentos</h2><div id="recentRows" class="recent"></div></article></div></section>
-      <section id="income" class="page"><div class="page-head"><div><h2>Receitas</h2><p>Salários, rendas extras e entradas recorrentes.</p></div><button id="addIncome" class="btn primary">＋ Nova renda</button></div><div class="card table-card"><div class="table-head"><span>Descrição</span><span>Pessoa</span><span>Tipo</span><span>Valor</span><span>Data</span><span>Ações</span></div><div id="incomeList"></div></div></section>
+      <section id="income" class="page"><div class="page-head"><div><h2>Receitas</h2><p>Salários, rendas extras e entradas recorrentes. Estornos e reembolsos entram em Finanças do casal.</p></div><button id="addIncome" class="btn primary">＋ Nova renda</button></div><div class="card table-card"><div class="table-head"><span>Descrição</span><span>Pessoa</span><span>Tipo</span><span>Valor</span><span>Data</span><span>Ações</span></div><div id="incomeList"></div></div></section>
       <section id="expenses" class="page"><div class="page-head"><div><h2>Despesas</h2><p>Seus gastos e os gastos em comum no período selecionado.</p></div><button class="btn primary add-expense-top">＋ Acrescentar gasto</button></div><div class="toolbar"><div class="search"><input id="expenseSearch" placeholder="Buscar pelo nome cadastrado" /></div><div class="period-filter"><select id="periodMonth" aria-label="Mês"></select><select id="periodYear" aria-label="Ano"></select></div></div><div class="card table-card"><div class="table-head"><span>Descrição</span><span>Responsável</span><span>Categoria</span><span>Valor</span><span>Data</span><span>Ações</span></div><div id="expenseList"></div><div class="total-row"><span>Total das despesas</span><strong id="expenseTotal" class="negative">R$ 0,00</strong></div></div></section>
       <section id="savings" class="page"><div class="page-head"><div><h2>Poupança</h2><p>O valor que cada um separa para guardar todos os meses.</p></div></div><div class="grid"><article class="card"><div class="metric-label">Poupança da Bia</div><div id="savingsBia" class="metric-value">R$ 0,00</div><button class="btn" onclick="editSavings('Bia')">Editar valor mensal</button></article><article class="card"><div class="metric-label">Poupança do Douglas</div><div id="savingsDouglas" class="metric-value">R$ 0,00</div><button class="btn" onclick="editSavings('Douglas')">Editar valor mensal</button></article><article class="card"><div class="metric-label">Poupança do casal</div><div id="savingsTotal" class="metric-value">R$ 0,00</div><div class="up">Meta mensal conjunta</div></article></div></section>
-      <section id="couple" class="page"><div class="empty-page"><div class="empty-icon">♡</div><h2>Finanças do casal</h2><p>Em breve, acompanhe a divisão proporcional e os acertos entre vocês.</p></div></section>
+      <section id="couple" class="page"><div class="page-head"><div><h2>Finanças do casal</h2><p>Separe o que é de cada um e acompanhe o que é compartilhado.</p></div><button id="addCredit" type="button" class="btn primary">＋ Lançar compensação</button></div><div class="grid"><article class="card"><div class="metric-label">Gastos da Bia</div><div id="biaTotal" class="metric-value">R$ 0,00</div><div class="down">No período selecionado</div></article><article class="card"><div class="metric-label">Gastos do Douglas</div><div id="douglasTotal" class="metric-value">R$ 0,00</div><div class="down">No período selecionado</div></article><article class="card"><div class="metric-label">Gastos compartilhados</div><div id="sharedTotal" class="metric-value">R$ 0,00</div><div class="down">Casa, obra, casamento e outros</div></article><article class="card"><div class="metric-label">Compensações</div><div id="creditTotal" class="metric-value">R$ 0,00</div><div class="up">Estornos, auxílios e reembolsos</div></article></div><div class="content-grid"><article class="card"><h2>Acerto do mês</h2><div id="settlementRows" class="recent"></div></article><article class="card"><h2>Como usar esta visão</h2><p class="sub">Marque despesas comuns como <strong>Casal</strong>. Valores que reduzem o custo — por exemplo estorno, Caju, auxílio ou venda — entram como compensação, sem misturar com salário.</p></article></div></section>
       <section id="goals" class="page"><div class="empty-page"><div class="empty-icon">◎</div><h2>Metas financeiras</h2><p>Crie metas e acompanhe cada conquista de vocês.</p></div></section>
-      <section id="reports" class="page"><div class="empty-page"><div class="empty-icon">▦</div><h2>Relatórios</h2><p>Visualize a evolução financeira por período e categoria.</p></div></section>
+      <section id="reports" class="page"><div class="page-head"><div><h2>Previsão de saldo</h2><p>O mesmo raciocínio da planilha: veja os próximos meses antes de assumir um gasto.</p></div><button id="setOpeningBalance" type="button" class="btn">Definir saldo inicial</button></div><div class="card table-card"><div class="table-head"><span>Mês</span><span>Entradas</span><span>Saídas</span><span>Compensações</span><span>Saldo do mês</span><span>Saldo acumulado</span></div><div id="forecastList"></div></div></section>
     </main>
   </div>
   <div id="modalWrap" class="modal-wrap hidden"><form id="entryForm" class="modal"><div class="modal-head"><h2 id="modalTitle">Nova renda</h2><button type="button" id="closeModal" class="close">×</button></div><input id="entryKind" type="hidden" /><input id="entryId" type="hidden" /><div id="formFields" class="form-grid"></div><div class="modal-actions"><button type="button" id="cancelModal" class="btn">Cancelar</button><button type="submit" class="btn primary">Salvar lançamento</button></div></form></div>
@@ -119,7 +119,139 @@
     function periodExpenses(){return data.expenses.flatMap(expense=>{const recurring=expense.purchaseType==='Recorrente'||expense.recurring;if(recurring){const months=monthDistance(expense.date);return months>=0&&[currentUser,'Casal'].includes(expense.person)?[{...expense,displayDate:addMonths(expense.date,months),installmentAmount:Number(expense.amount),installmentIndex:1}]:[]}const count=Number(expense.installments||1);return Array.from({length:count},(_,index)=>{const date=addMonths(expense.date,index);return date.slice(0,7)===periodKey()&&[currentUser,'Casal'].includes(expense.person)?[{...expense,installmentIndex:index+1,displayDate:date,installmentAmount:Number(expense.amount)/count}]:[]}).flat()})}
     function renderMetrics(){const ins=periodIncomes().reduce((total,income)=>total+Number(income.amount),0);const out=periodExpenses().reduce((total,expense)=>total+expense.installmentAmount,0);byId('incomeMetric').textContent=money(ins);byId('expenseMetric').textContent=money(out);byId('balanceMetric').textContent=money(ins-out)}
     function renderRecent(){const rows=[...periodExpenses().slice(-3).reverse().map(x=>({icon:'↘',title:x.name,sub:x.category,value:-x.installmentAmount})),...periodIncomes().slice(-1).map(x=>({icon:'↗',title:x.name,sub:'Receita',value:x.amount}))];byId('recentRows').innerHTML=rows.map(x=>`<div class="row"><div class="row-icon">${x.icon}</div><div class="detail"><strong>${x.title}</strong><small>${x.sub}</small></div><span class="amount ${x.value<0?'negative':'positive'}">${x.value<0?'- ':''}${money(Math.abs(x.value))}</span></div>`).join('')}
-    if(currentUser)start(); else renderLists();
+    // A renderização inicial acontece ao fim do script, depois das funções de planejamento.
+
+    // Camada de planejamento inspirada na planilha: despesas pessoais, do casal e compensações.
+    const own = person => [person, 'Casal'];
+    const isCredit = entry => entry.isCredit === true || entry.type === 'Compensação';
+    const entriesFor = (year, month, person='Todos') => {
+      const key = `${year}-${String(month + 1).padStart(2, '0')}`;
+      const relevant = expense => person === 'Todos' || own(person).includes(expense.person);
+      return data.expenses.flatMap(expense => {
+        if (!relevant(expense)) return [];
+        const recurring = expense.purchaseType === 'Recorrente' || expense.recurring;
+        if (recurring) return key >= expense.date.slice(0, 7) ? [{...expense, amountForMonth:Number(expense.amount), installmentAmount:Number(expense.amount), installmentIndex:1, displayDate:addMonths(expense.date, (year-Number(expense.date.slice(0,4)))*12+month-(Number(expense.date.slice(5,7))-1))}] : [];
+        const installments = Number(expense.installments || 1);
+        return Array.from({length:installments}, (_, index) => { const displayDate=addMonths(expense.date,index); return displayDate.slice(0,7)===key ? [{...expense, amountForMonth:Number(expense.amount)/installments, installmentAmount:Number(expense.amount)/installments, installmentIndex:index+1, displayDate}] : []; });
+      });
+    };
+    const incomesFor = (year, month, person='Todos') => {
+      const key = `${year}-${String(month + 1).padStart(2, '0')}`;
+      return data.incomes.filter(income => {
+        const relevant = person === 'Todos' || income.person === person || income.person === 'Casal';
+        const recurring = income.frequency && income.frequency !== 'Única';
+        return relevant && (recurring ? key >= income.date.slice(0,7) && (!income.end || key <= income.end.slice(0,7)) : income.date.slice(0,7) === key);
+      });
+    };
+    function renderCouple(){
+      const all = entriesFor(selectedYear, selectedMonth, 'Todos');
+      const total = person => all.filter(x => x.person === person).reduce((sum, x) => sum + x.amountForMonth, 0);
+      const shared = total('Casal');
+      const credits = incomesFor(selectedYear, selectedMonth, 'Todos').filter(isCredit).reduce((sum, x) => sum + Number(x.amount), 0);
+      byId('biaTotal').textContent = money(total('Bia'));
+      byId('douglasTotal').textContent = money(total('Douglas'));
+      byId('sharedTotal').textContent = money(shared);
+      byId('creditTotal').textContent = money(credits);
+      const biaShare = total('Bia') + shared / 2;
+      const douglasShare = total('Douglas') + shared / 2;
+      byId('settlementRows').innerHTML = [
+        ['Bia: responsabilidade prevista', biaShare],
+        ['Douglas: responsabilidade prevista', douglasShare],
+        ['Custo do casal após compensações', Math.max(0, total('Bia') + total('Douglas') + shared - credits)]
+      ].map(([label, value]) => `<div class="row"><div class="row-icon">♡</div><div class="detail"><strong>${label}</strong><small>${monthNames[selectedMonth]} de ${selectedYear}</small></div><span class="amount ${label.startsWith('Custo') ? 'negative' : ''}">${money(value)}</span></div>`).join('');
+    }
+    function renderForecast(){
+      let accumulated = Number(localStorage.getItem('entreNosOpeningBalance') || 0);
+      const rows = Array.from({length:6}, (_, offset) => {
+        const first = new Date(selectedYear, selectedMonth + offset, 1);
+        const year = first.getFullYear(), month = first.getMonth();
+        const inflows = incomesFor(year, month, 'Todos');
+        const income = inflows.filter(x => !isCredit(x)).reduce((sum, x) => sum + Number(x.amount), 0);
+        const credit = inflows.filter(isCredit).reduce((sum, x) => sum + Number(x.amount), 0);
+        const expense = entriesFor(year, month, 'Todos').reduce((sum, x) => sum + x.amountForMonth, 0);
+        const balance = income + credit - expense;
+        accumulated += balance;
+        return `<div class="income-row"><strong>${monthNames[month]} ${year}</strong><span class="positive">${money(income)}</span><span class="negative">${money(expense)}</span><span class="positive">${money(credit)}</span><strong class="${balance < 0 ? 'negative' : 'positive'}">${money(balance)}</strong><strong class="${accumulated < 0 ? 'negative' : 'positive'}">${money(accumulated)}</strong></div>`;
+      });
+      byId('forecastList').innerHTML = rows.join('');
+    }
+    function renderMetrics(){
+      const inflows = incomesFor(selectedYear, selectedMonth, currentUser);
+      const income = inflows.filter(x => !isCredit(x)).reduce((sum, x) => sum + Number(x.amount), 0);
+      const credits = inflows.filter(isCredit).reduce((sum, x) => sum + Number(x.amount), 0);
+      const expense = entriesFor(selectedYear, selectedMonth, currentUser).reduce((sum, x) => sum + x.amountForMonth, 0);
+      byId('incomeMetric').textContent = money(income);
+      byId('expenseMetric').textContent = money(Math.max(0, expense - credits));
+      byId('balanceMetric').textContent = money(income + credits - expense);
+    }
+    function renderLists(){
+      byId('incomeList').innerHTML = data.incomes.map(incomeMarkup).join('');
+      const q = byId('expenseSearch').value.toLowerCase();
+      const expenses = entriesFor(selectedYear, selectedMonth, currentUser).filter(x => x.name.toLowerCase().includes(q));
+      byId('expenseList').innerHTML = expenses.map(expenseMarkup).join('') || '<div class="empty-page"><h2>Nenhum gasto encontrado</h2><p>Não há gastos seus ou em comum neste período.</p></div>';
+      byId('expenseTotal').textContent = money(expenses.reduce((sum, x) => sum + x.amountForMonth, 0));
+      renderPeriod(); renderMetrics(); renderRecent(); renderSavings(); renderCouple(); renderForecast();
+    }
+    function openModal(kind, entry=null){
+      if(kind === 'income'){
+        byId('entryKind').value='income'; byId('entryId').value=entry?.id||''; byId('modalTitle').textContent=(entry?'Editar ':'Nova ')+'renda';
+        byId('formFields').innerHTML=field('Nome da renda','fName','text',entry?.name||'','full')+select('Pessoa','fPerson',entry?.person||currentUser,['Bia','Douglas'])+select('Categoria','fType',entry?.type||'Renda extra',['Salário','13º','Férias','Freelance','Venda','PIX recebido','Rendimento','Presente','Renda extra','Outros'])+field('Valor','fAmount','number',entry?.amount||'','','step="0.01" min="0"')+field('Data','fDate','date',entry?.date||`${selectedYear}-${String(selectedMonth+1).padStart(2,'0')}-05`)+select('Frequência','fFrequency',entry?.frequency||'Única',['Única','Todo mês','Personalizada'])+`<div id="endField" class="field recurrence-extra ${(entry?.frequency&&entry.frequency!=='Única')?'show':''}"><label for="fEnd">Quando encerra?</label><input id="fEnd" type="date" value="${entry?.end||''}"></div>`;
+        byId('modalWrap').classList.remove('hidden'); byId('fFrequency').onchange=()=>byId('endField').classList.toggle('show',byId('fFrequency').value!=='Única'); return;
+      }
+      if(kind === 'expense'){
+        const recurring=entry?.purchaseType==='Recorrente'||entry?.recurring, installments=Number(entry?.installments||1), purchaseType=recurring?'Recorrente':installments>1?'Parcelada':'Única';
+        byId('entryKind').value='expense'; byId('entryId').value=entry?.id||''; byId('modalTitle').textContent=(entry?'Editar ':'Nova ')+'despesa';
+        const categories=[...new Set([entry?.category||'Geral','Alimentação','Moradia','Casa','Transporte','Saúde','Educação','Lazer','Assinaturas','Pets','Vestuário','Impostos','Presentes','Outros'])];
+        byId('formFields').innerHTML=field('Nome do gasto','fName','text',entry?.name||'','full')+select('Responsável','fPerson',entry?.person||currentUser,['Bia','Douglas','Casal'])+select('Categoria','fCategory',entry?.category||'Geral',categories)+field(purchaseType==='Parcelada'?'Valor total da compra':'Valor','fAmount','number',entry?.amount||'','','step="0.01" min="0"')+field('Data de início','fDate','date',entry?.date||`${selectedYear}-${String(selectedMonth+1).padStart(2,'0')}-12`)+select('Tipo do gasto','fPurchaseType',purchaseType,['Única','Parcelada','Recorrente'])+`<div id="installmentField" class="field recurrence-extra ${purchaseType==='Parcelada'?'show':''}"><label for="fInstallments">Em quantas vezes?</label><input id="fInstallments" type="number" min="2" value="${installments>1?installments:2}"></div><div class="notice full-field">Use “Recorrente” para contas fixas; use “Parcelada” para compras no cartão.</div>`;
+        byId('modalWrap').classList.remove('hidden'); byId('fPurchaseType').onchange=()=>byId('installmentField').classList.toggle('show',byId('fPurchaseType').value==='Parcelada'); return;
+      }
+      byId('entryKind').value = 'credit'; byId('entryId').value = entry?.id || '';
+      byId('modalTitle').textContent = entry ? 'Editar compensação' : 'Nova compensação';
+      byId('formFields').innerHTML = field('Descrição','fName','text',entry?.name || '','full') + select('Beneficiário','fPerson',entry?.person || currentUser,['Bia','Douglas','Casal']) + select('Tipo','fType',entry?.type || 'Estorno',['Estorno','Reembolso','Auxílio','Vale/Caju','Venda','Transferência entre vocês','Compensação']) + field('Valor','fAmount','number',entry?.amount || '','','step="0.01" min="0"') + field('Data','fDate','date',entry?.date || `${selectedYear}-${String(selectedMonth+1).padStart(2,'0')}-12`) + '<div class="notice full-field">Compensações reduzem o custo do período, sem aparecer como salário ou renda recorrente.</div>';
+      byId('modalWrap').classList.remove('hidden');
+    }
+    byId('entryForm').onsubmit = event => {
+      event.preventDefault();
+      const kind=byId('entryKind').value;
+      if(kind === 'opening-balance'){
+        const amount = Number(byId('fAmount').value);
+        if(!Number.isFinite(amount)) return;
+        localStorage.setItem('entreNosOpeningBalance', String(amount));
+        renderForecast();
+        byId('modalWrap').classList.add('hidden');
+        return;
+      }
+      if(kind !== 'credit'){
+        const key=kind==='income'?'incomes':'expenses', id=Number(byId('entryId').value);
+        let entry={id:id||Date.now(),name:byId('fName').value.trim(),person:byId('fPerson').value,amount:Number(byId('fAmount').value),date:byId('fDate').value};
+        if(kind==='income') Object.assign(entry,{type:byId('fType').value,frequency:byId('fFrequency').value,end:byId('fEnd')?.value||''});
+        else {const purchaseType=byId('fPurchaseType').value; Object.assign(entry,{category:byId('fCategory').value.trim(),purchaseType,installments:purchaseType==='Parcelada'?Number(byId('fInstallments').value):1});}
+        const index=data[key].findIndex(x=>x.id===id); index>=0?data[key][index]=entry:data[key].push(entry); save(); renderLists(); byId('modalWrap').classList.add('hidden'); return;
+      }
+      const id = Number(byId('entryId').value);
+      const entry = {id:id || Date.now(), name:byId('fName').value.trim(), person:byId('fPerson').value, type:byId('fType').value, amount:Number(byId('fAmount').value), date:byId('fDate').value, frequency:'Única', end:'', isCredit:true};
+      const index = data.incomes.findIndex(x => x.id === id);
+      index >= 0 ? data.incomes[index] = entry : data.incomes.push(entry);
+      save(); renderLists(); byId('modalWrap').classList.add('hidden');
+    };
+    function openCreditModal(){
+      byId('entryKind').value = 'credit';
+      byId('entryId').value = '';
+      byId('modalTitle').textContent = 'Nova compensação';
+      byId('formFields').innerHTML = field('Descrição','fName','text','','full') + select('Beneficiário','fPerson',currentUser,['Bia','Douglas','Casal']) + select('Tipo','fType','Estorno',['Estorno','Reembolso','Auxílio','Vale/Caju','Venda','Transferência entre vocês','Compensação']) + field('Valor','fAmount','number','','','step="0.01" min="0"') + field('Data','fDate','date',`${selectedYear}-${String(selectedMonth + 1).padStart(2,'0')}-12`) + '<div class="notice full-field">Compensações reduzem o custo do período, sem aparecer como salário.</div>';
+      byId('modalWrap').classList.remove('hidden');
+    }
+    function openOpeningBalanceModal(){
+      byId('entryKind').value = 'opening-balance';
+      byId('entryId').value = '';
+      byId('modalTitle').textContent = 'Definir saldo inicial';
+      byId('formFields').innerHTML = field('Saldo acumulado antes deste mês','fAmount','number',localStorage.getItem('entreNosOpeningBalance') || '0','full','step="0.01"') + '<div class="notice full-field">Esse valor será usado como ponto de partida da previsão de saldo.</div>';
+      byId('modalWrap').classList.remove('hidden');
+    }
+    byId('addCredit').onclick = openCreditModal;
+    byId('setOpeningBalance').onclick = openOpeningBalanceModal;
+    document.querySelectorAll('.nav button').forEach(button => button.onclick = () => { page(button.dataset.page); if(button.dataset.page === 'couple') renderCouple(); if(button.dataset.page === 'reports') renderForecast(); });
+    renderLists();
   </script>
 </body>
 </html>
